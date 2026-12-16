@@ -13,7 +13,7 @@ Hold a shortcut, speak, and Yap types your words into the app you are using: ema
 
 Scoop runs Yap's own installer, which installs it for your Windows account and adds it to the Start menu; Yap then keeps itself up to date. Open it from the Start menu to set it up. Plans and the free try: [yapapp.cc/pricing](https://yapapp.cc/pricing). More: [yapapp.cc/windows](https://yapapp.cc/windows).
 
-Yap is also in winget (`winget install yap`), Chocolatey (`choco install yap`) and the [Microsoft Store](https://apps.microsoft.com/detail/9N43FGHT4TWP).
+Yap is also in winget (`winget install -e --id OMegaEnterprise.Yap`), Chocolatey (`choco install yap`) and the [Microsoft Store](https://apps.microsoft.com/detail/9N43FGHT4TWP).
 
 ## How this bucket stays current
 
