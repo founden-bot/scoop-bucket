@@ -1,0 +1,33 @@
+name: Yap install test
+# Installs Yap from this bucket with Scoop on a Windows runner, checks it, and uninstalls it again (bin/test.ps1):
+# on every change to the manifest or the test, by hand, and every Monday.
+on:
+  push:
+    paths: ["bucket/yap.json", "bin/test.ps1", ".github/workflows/yap-test.yml"]
+  pull_request:
+    paths: ["bucket/yap.json", "bin/test.ps1", ".github/workflows/yap-test.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * 1"
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Scoop
+        shell: pwsh
+        run: |
+          Invoke-Expression "& {$(Invoke-RestMethod https://get.scoop.sh)} -RunAsAdmin"
+          Join-Path $env:USERPROFILE 'scoop\shims' | Out-File -Append -Encoding utf8 $env:GITHUB_PATH
+      - name: Install and uninstall Yap
+        shell: pwsh
+        run: |
+          if ('${{ github.ref }}' -eq 'refs/heads/main') {
+            # The published bucket, the way a person adds it.
+            scoop bucket add founden "$env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY"
+            ./bin/test.ps1 -Install founden/yap
+          } else {
+            ./bin/test.ps1 -Install "$env:GITHUB_WORKSPACE\bucket\yap.json"
+          }

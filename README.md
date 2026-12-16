@@ -1,0 +1,20 @@
+# Scoop bucket of O-mega Enterprise apps
+
+Windows apps made by O-mega Enterprise, Inc., for [Scoop](https://scoop.sh).
+
+## Yap: offline dictation and voice typing for Windows
+
+```powershell
+scoop bucket add founden https://github.com/founden-bot/scoop-bucket
+scoop install founden/yap
+```
+
+Hold a shortcut, speak, and Yap types your words into the app you are using: email, chat, documents, code editors. Speech recognition runs on your PC, so it works offline and your voice never leaves it. 25 languages, your own words and names, spoken punctuation. Windows 10 and 11, x64 and Arm64.
+
+Scoop runs Yap's own installer, which installs it for your Windows account and adds it to the Start menu; Yap then keeps itself up to date. Open it from the Start menu to set it up. Plans and the free try: [yapapp.cc/pricing](https://yapapp.cc/pricing). More: [yapapp.cc/windows](https://yapapp.cc/windows).
+
+Yap is also in winget (`winget install yap`), Chocolatey (`choco install yap`) and the [Microsoft Store](https://apps.microsoft.com/detail/9N43FGHT4TWP).
+
+## How this bucket stays current
+
+Every three hours a workflow reads which Windows release yapapp.cc serves (Yap's own update feed), installs and uninstalls that release with Scoop on a Windows runner, and only then updates `bucket/yap.json` ([Follow Yap releases](.github/workflows/yap-follow.yml), [Yap install test](.github/workflows/yap-test.yml)).

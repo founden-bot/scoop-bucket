@@ -1,0 +1,51 @@
+name: Follow Yap releases
+# Every three hours: read which Windows release yapapp.cc serves (bin/follow.ps1, Yap's own update feed). When it is
+# newer than bucket/yap.json, install and uninstall it with Scoop on a Windows runner (bin/test.ps1) and only then
+# commit the new manifest. Yap updates itself after install, so this keeps new installs on the current release.
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+concurrency: follow-yap
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.follow.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: follow
+        shell: pwsh
+        run: ./bin/follow.ps1
+  release:
+    needs: check
+    if: needs.check.outputs.changed == 'true'
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - id: follow
+        shell: pwsh
+        run: ./bin/follow.ps1
+      - name: Install Scoop
+        if: steps.follow.outputs.changed == 'true'
+        shell: pwsh
+        run: |
+          Invoke-Expression "& {$(Invoke-RestMethod https://get.scoop.sh)} -RunAsAdmin"
+          Join-Path $env:USERPROFILE 'scoop\shims' | Out-File -Append -Encoding utf8 $env:GITHUB_PATH
+      - name: Install and uninstall the new release
+        if: steps.follow.outputs.changed == 'true'
+        shell: pwsh
+        run: ./bin/test.ps1 -Install "$env:GITHUB_WORKSPACE\bucket\yap.json"
+      - name: Publish the new manifest
+        if: steps.follow.outputs.changed == 'true'
+        shell: pwsh
+        run: |
+          $version = (Get-Content bucket/yap.json -Raw | ConvertFrom-Json).version
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "yap $version"
+          git push
