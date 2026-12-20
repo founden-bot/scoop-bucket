@@ -1,39 +1,39 @@
 {
-    "version": "0.7.91",
-    "description": "Private dictation, voice typing and speech to text for Windows. Hold a shortcut, speak, and Yap types your words into the app you are using. Speech recognition runs on your PC, even offline.",
-    "homepage": "https://yapapp.cc/windows",
-    "license": {
-        "identifier": "Proprietary",
-        "url": "https://yapapp.cc/legal/terms"
+  "version": "0.7.92",
+  "description": "Private dictation, voice typing and speech to text for Windows. Hold a shortcut, speak, and Yap types your words into the app you are using. Speech recognition runs on your PC, even offline.",
+  "homepage": "https://yapapp.cc/windows",
+  "license": {
+    "identifier": "Proprietary",
+    "url": "https://yapapp.cc/legal/terms"
+  },
+  "notes": [
+    "Yap is installed for your Windows account by its own installer, and it keeps itself up to date.",
+    "Open Yap from the Start menu: it prepares its speech model once, then you hold the shortcut and talk."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/founden-bot/yap-releases/releases/download/v0.7.92/Yap-0.7.92-win-x64.exe#/yap-setup.exe",
+      "hash": "3aac9e52fc30754ea81c72a59ca3c86ea0da461e3f791e9d4d8a14e1be05b6c6"
     },
-    "notes": [
-        "Yap is installed for your Windows account by its own installer, and it keeps itself up to date.",
-        "Open Yap from the Start menu: it prepares its speech model once, then you hold the shortcut and talk."
-    ],
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/founden-bot/yap-releases/releases/download/v0.7.91/Yap-0.7.91-win-x64.exe#/yap-setup.exe",
-            "hash": "ddf240fe91d16d4680c1c9933412c0b7b182b8be4c7fe65545a42a3ad5ddc9c9"
-        },
-        "arm64": {
-            "url": "https://github.com/founden-bot/yap-releases/releases/download/v0.7.91/Yap-0.7.91-win-arm64.exe#/yap-setup.exe",
-            "hash": "358e85818861d3e01cd97cf2c889717842f9f87ca5c8e7c56e863852766ff16b"
-        }
-    },
-    "installer": {
-        "script": [
-            "Get-Process Yap -ErrorAction SilentlyContinue | Stop-Process -Force",
-            "$setup = Start-Process -FilePath \"$dir\\yap-setup.exe\" -ArgumentList '/S' -Wait -PassThru",
-            "if ($setup.ExitCode -ne 0) { throw \"Yap's installer stopped with exit code $($setup.ExitCode)\" }",
-            "Remove-Item \"$dir\\yap-setup.exe\""
-        ]
-    },
-    "uninstaller": {
-        "script": [
-            "Get-Process Yap -ErrorAction SilentlyContinue | Stop-Process -Force",
-            "$entry = Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*' -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^Yap( |$)' } | Select-Object -First 1",
-            "$command = if ($entry.QuietUninstallString) { $entry.QuietUninstallString } elseif ($entry.UninstallString) { \"$($entry.UninstallString) /S\" }",
-            "if ($command -match '^\"([^\"]+)\"\\s*(.*)$') { Start-Process -FilePath $Matches[1] -ArgumentList $Matches[2] -Wait }"
-        ]
+    "arm64": {
+      "url": "https://github.com/founden-bot/yap-releases/releases/download/v0.7.92/Yap-0.7.92-win-arm64.exe#/yap-setup.exe",
+      "hash": "dd99367a0d46b0a53ad563860ceb68b5ae0a3ec43d0d2ad098f773fbca02de0b"
     }
+  },
+  "installer": {
+    "script": [
+      "Get-Process Yap -ErrorAction SilentlyContinue | Stop-Process -Force",
+      "$setup = Start-Process -FilePath \"$dir\\yap-setup.exe\" -ArgumentList '/S' -Wait -PassThru",
+      "if ($setup.ExitCode -ne 0) { throw \"Yap's installer stopped with exit code $($setup.ExitCode)\" }",
+      "Remove-Item \"$dir\\yap-setup.exe\""
+    ]
+  },
+  "uninstaller": {
+    "script": [
+      "Get-Process Yap -ErrorAction SilentlyContinue | Stop-Process -Force",
+      "$entry = Get-ItemProperty 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*' -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match '^Yap( |$)' } | Select-Object -First 1",
+      "$command = if ($entry.QuietUninstallString) { $entry.QuietUninstallString } elseif ($entry.UninstallString) { \"$($entry.UninstallString) /S\" }",
+      "if ($command -match '^\"([^\"]+)\"\\s*(.*)$') { Start-Process -FilePath $Matches[1] -ArgumentList $Matches[2] -Wait }"
+    ]
+  }
 }
