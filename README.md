@@ -15,6 +15,8 @@ Scoop runs Yap's own installer, which installs it for your Windows account and a
 
 Yap is also in winget (`winget install -e --id OMegaEnterprise.Yap`), Chocolatey (`choco install yap`) and the [Microsoft Store](https://apps.microsoft.com/detail/9N43FGHT4TWP).
 
+For teams (engineering, medical clinics, law firms, therapy practices), self-serve **Multi-Seat Team Lifetime Bundles** ($267 for 3 seats, $395 for 5 seats, $690 for 10 seats once on Stripe, covering Windows, Mac, iPhone, and Android) are at [yapapp.cc/teams/lifetime](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=teams), alongside [printable IT & compliance procurement kits](https://yapapp.cc/procurement?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=procurement) and [founden-bot/offline-voice-coding-kit](https://github.com/founden-bot/offline-voice-coding-kit).
+
 ## How this bucket stays current
 
 Every three hours a workflow reads which Windows release yapapp.cc serves (Yap's own update feed), installs and uninstalls that release with Scoop on a Windows runner, and only then updates `bucket/yap.json` ([Follow Yap releases](.github/workflows/yap-follow.yml), [Yap install test](.github/workflows/yap-test.yml)).
