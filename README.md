@@ -28,3 +28,8 @@ Every three hours a workflow reads which Windows release yapapp.cc serves (Yap's
 - **3-Year Offline vs Cloud Dictation Calculator:** [yapapp.cc/calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=calculator)
 - **Hands-Free RSI & Privacy Playbooks:** [yapapp.cc/playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=playbooks)
 - **Zero-Login Stripe Checkout:** [Own Yap Pro Lifetime ($99 launch through Jan 7, regular $129 once)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=lifetime#prepaid) or [Team Lifetime Packs (3/5/10 seats, VAT/EIN invoice)](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=teams#order)
+
+## Real Product Walkthrough Demos
+
+- [Demo 1 (57s MP4): Local Audio-to-Text, 3-Year Savings Calculator & Voice Coding](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-offline-voice-coding-mac-demo.mp4)
+- [Demo 2 (60s MP4): Privacy Playbooks, Multi-Seat Team Lifetime & Zero-Login Stripe Checkout](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-private-mac-dictation-teams-demo.mp4)
