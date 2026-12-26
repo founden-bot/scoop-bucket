@@ -20,3 +20,11 @@ For teams (engineering, medical clinics, law firms, therapy practices), self-ser
 ## How this bucket stays current
 
 Every three hours a workflow reads which Windows release yapapp.cc serves (Yap's own update feed), installs and uninstalls that release with Scoop on a Windows runner, and only then updates `bucket/yap.json` ([Follow Yap releases](.github/workflows/yap-follow.yml), [Yap install test](.github/workflows/yap-test.yml)).
+
+
+## Try Offline Now or Own Yap Pro Lifetime (No Subscription Required)
+
+- **Try local audio-to-text in your browser (zero install, zero upload):** [yapapp.cc/audio-to-text](https://yapapp.cc/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=demo)
+- **3-Year Offline vs Cloud Dictation Calculator:** [yapapp.cc/calculator](https://yapapp.cc/calculator?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=calculator)
+- **Hands-Free RSI & Privacy Playbooks:** [yapapp.cc/playbooks](https://yapapp.cc/playbooks?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=playbooks)
+- **Zero-Login Stripe Checkout:** [Own Yap Pro Lifetime ($99 launch through Jan 7, regular $129 once)](https://yapapp.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=lifetime#prepaid) or [Team Lifetime Packs (3/5/10 seats, VAT/EIN invoice)](https://yapapp.cc/teams/lifetime?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket&utm_content=teams#order)
