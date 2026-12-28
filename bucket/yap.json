@@ -1,5 +1,5 @@
 {
-  "version": "0.7.92",
+  "version": "0.7.94",
   "description": "Private dictation, voice typing and speech to text for Windows. Hold a shortcut, speak, and Yap types your words into the app you are using. Speech recognition runs on your PC, even offline.",
   "homepage": "https://yapapp.cc/windows",
   "license": {
@@ -12,12 +12,12 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/founden-bot/yap-releases/releases/download/v0.7.92/Yap-0.7.92-win-x64.exe#/yap-setup.exe",
-      "hash": "3aac9e52fc30754ea81c72a59ca3c86ea0da461e3f791e9d4d8a14e1be05b6c6"
+      "url": "https://github.com/founden-bot/yap-releases/releases/download/v0.7.94/Yap-0.7.94-win-x64.exe#/yap-setup.exe",
+      "hash": "732c7cfb1342c5254670fb5482ee024622211d0541144ccd754e8077440deb97"
     },
     "arm64": {
-      "url": "https://github.com/founden-bot/yap-releases/releases/download/v0.7.92/Yap-0.7.92-win-arm64.exe#/yap-setup.exe",
-      "hash": "dd99367a0d46b0a53ad563860ceb68b5ae0a3ec43d0d2ad098f773fbca02de0b"
+      "url": "https://github.com/founden-bot/yap-releases/releases/download/v0.7.94/Yap-0.7.94-win-arm64.exe#/yap-setup.exe",
+      "hash": "d7504048714b8d97d980070f771b5c7240e2d83ee14f903faab32fac4f8bb9ba"
     }
   },
   "installer": {
