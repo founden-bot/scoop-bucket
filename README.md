@@ -33,3 +33,8 @@ Every three hours a workflow reads which Windows release yapapp.cc serves (Yap's
 
 - [Demo 1 (57s MP4): Local Audio-to-Text, 3-Year Savings Calculator & Voice Coding](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-offline-voice-coding-mac-demo.mp4)
 - [Demo 2 (60s MP4): Privacy Playbooks, Multi-Seat Team Lifetime & Zero-Login Stripe Checkout](https://github.com/founden-bot/offline-voice-coding-kit/releases/download/v1.2.0/yap-private-mac-dictation-teams-demo.mp4)
+
+## Deutsch (DACH / DSGVO) & Português (Brasil & Portugal / LGPD)
+
+- **Deutsch (EUR / CHF):** [Lokaler Browser-Transkribierer (60 Min. frei)](https://yapapp.cc/de/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket-de) · [DSGVO- & Flugmodus-Nachweis](https://yapapp.cc/de/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket-de) · [Team-Lifetime-Pakete ab 267 €](https://yapapp.cc/de/teams?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket-de#order)
+- **Português (BRL / EUR):** [Transcritor local no navegador (60 min gratis)](https://yapapp.cc/pt/audio-to-text?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket-pt) · [Central LGPD e Modo Aviao](https://yapapp.cc/pt/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket-pt) · [Pacotes Vitalicios para Equipes a partir de R$ 1.446](https://yapapp.cc/pt/teams?utm_source=github&utm_medium=readme&utm_campaign=scoop-bucket-pt#order)
