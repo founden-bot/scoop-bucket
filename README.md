@@ -11,7 +11,7 @@ scoop install founden/yap
 
 Hold a shortcut, speak, and Yap types your words into the app you are using: email, chat, documents, code editors. Speech recognition runs on your PC, so it works offline and your voice never leaves it. 25 languages, your own words and names, spoken punctuation. Windows 10 and 11, x64 and Arm64.
 
-Scoop runs Yap's own installer, which installs it for your Windows account and adds it to the Start menu; Yap then keeps itself up to date. Open it from the Start menu to set it up. Plans and the free try: [yapapp.cc/pricing](https://yapapp.cc/pricing). More: [yapapp.cc/windows](https://yapapp.cc/windows).
+Scoop runs Yap's own installer, which installs it for your Windows account and adds it to the Start menu; Yap then keeps itself up to date. Open it from the Start menu to set it up. Plans and the free try: [yapapp.cc/pricing](https://yapapp.cc/pricing). [Windows setup and Microsoft Store option](https://yapapp.cc/windows?utm_source=github&utm_medium=readme&utm_campaign=windows_offline&utm_content=scoop-setup). After the model downloads, disconnect from the network and open a blank Notepad document. Hold **Ctrl + Windows**, say a new sentence and release both keys. Read the text back before reconnecting.
 
 Yap is also in winget (`winget install -e --id OMegaEnterprise.Yap`), Chocolatey (`choco install yap`) and the [Microsoft Store](https://apps.microsoft.com/detail/9N43FGHT4TWP).
 
